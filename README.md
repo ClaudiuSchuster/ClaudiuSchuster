@@ -40,7 +40,7 @@ The gold and blue [twin lenses](https://oss-oo.io/OSS-OO/oss-oo/src/commit/cd44d
 ---
 
 At [Capgemini](https://github.com/Capgemini), I work on cloud security.<br>
-[Visit my professional GitHub profile ↗](https://github.com/claudiuschuster-capgemini)
+[Visit my professional GitHub profile ↗](https://github.com/ClaudiuSchuster-Capgemini)
 
 ---
 
