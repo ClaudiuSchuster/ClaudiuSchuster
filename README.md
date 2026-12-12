@@ -13,9 +13,6 @@ That’s what I love about open source.
 **[My work now lives on OSS-OO ↗](https://oss-oo.io/ClaudiuSchuster)**<br>
 Drop by the Laboratorium to see what’s on my workbench, explore the code or tell me what you’ve built with it.
 
-At Capgemini, I work on cloud security.<br>
-[Visit my professional GitHub profile ↗](https://github.com/claudiuschuster-capgemini)
-
 [My website](https://claudiuschuster.de/)  ·  [OSS Singularity](https://oss-singularity.io/)
 
 <details>
@@ -39,6 +36,11 @@ This is the notice GitHub showed us about OSS Singularity.
 The gold and blue [twin lenses](https://oss-oo.io/OSS-OO/oss-oo/src/commit/cd44dc1f2500ba3ed57b2a58a3a7bd8fdffd7d9f/profile-marks/oss-oo-avatar.svg) are by the oss-oo.io team, 2026. I adapted them for the profile link under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 </details>
+
+---
+
+At Capgemini, I work on cloud security.<br>
+[Visit my professional GitHub profile ↗](https://github.com/claudiuschuster-capgemini)
 
 ---
 
