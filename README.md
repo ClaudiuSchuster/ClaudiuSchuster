@@ -13,6 +13,9 @@ That’s what I love about open source.
 **[My work now lives on OSS-OO ↗](https://oss-oo.io/ClaudiuSchuster)**<br>
 Drop by the Laboratorium to see what’s on my workbench, explore the code or tell me what you’ve built with it.
 
+At Capgemini, I work on cloud security.<br>
+[Visit my professional GitHub profile ↗](https://github.com/claudiuschuster-capgemini)
+
 [My website](https://claudiuschuster.de/)  ·  [OSS Singularity](https://oss-singularity.io/)
 
 <details>
